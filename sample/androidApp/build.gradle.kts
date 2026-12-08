@@ -5,7 +5,11 @@ plugins {
 
 android {
   namespace = "dev.darkokoa.datetimewheelpicker.androidapp"
-  compileSdk = 37
+  compileSdk {
+    version = release(37) {
+      minorApiLevel = 1
+    }
+  }
 
   defaultConfig {
     applicationId = "dev.darkokoa.datetimewheelpicker.androidApp"
