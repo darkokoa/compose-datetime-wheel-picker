@@ -12,7 +12,11 @@ plugins {
 kotlin {
   android {
     namespace = "dev.darkokoa.datetimewheelpicker.sample"
-    compileSdk = 37
+    compileSdk {
+      version = release(37) {
+        minorApiLevel = 1
+      }
+    }
     minSdk = 24
 
     compilerOptions {
