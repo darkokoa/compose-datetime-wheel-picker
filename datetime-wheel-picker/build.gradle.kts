@@ -112,6 +112,15 @@ afterEvaluate {
     }
   }
 
+  // KSP >= 2.3.11 no longer skips the per-target KSP tasks (kspKotlinJvm, ...) when they have no
+  // processors, and they see the generated commonMain directory as an input, so they must also
+  // run after kspCommonMainKotlinMetadata.
+  tasks.withType<com.google.devtools.ksp.gradle.KspAATask>().configureEach {
+    if (name != "kspCommonMainKotlinMetadata") {
+      dependsOn("kspCommonMainKotlinMetadata")
+    }
+  }
+
   // Make all tasks depend on KSP if their names contain specific patterns
   tasks.configureEach {
     if (name.contains("SourcesJar") || name == "sourcesJar") {
