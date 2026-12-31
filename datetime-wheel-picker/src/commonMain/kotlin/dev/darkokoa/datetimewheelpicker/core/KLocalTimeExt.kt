@@ -2,10 +2,11 @@ package dev.darkokoa.datetimewheelpicker.core
 
 import kotlinx.datetime.LocalTime
 import kotlinx.datetime.TimeZone
+import kotlinx.datetime.TimeZoneContext
 import kotlinx.datetime.toLocalDateTime
 import kotlin.time.Clock
 
-internal fun LocalTime.Companion.now(timeZone: TimeZone = TimeZone.currentSystemDefault()): LocalTime {
+internal fun LocalTime.Companion.now(timeZone: TimeZone = TimeZoneContext.System.currentTimeZone()): LocalTime {
   return Clock.System.now().toLocalDateTime(timeZone).time
 }
 
