@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.5.1 - 2026-12-31
+
+### Changed
+
+- Updated **Kotlin** from `2.4.20` to `2.5.0`
+  ([#168](https://github.com/darkokoa/compose-datetime-wheel-picker/pull/168)).
+- Updated **Compose Multiplatform** (`runtime`, `foundation`, `ui`) from `1.12.1` to `1.13.0`
+  ([#169](https://github.com/darkokoa/compose-datetime-wheel-picker/pull/169)) and **Compose
+  Material 3** from `1.9.0` to `1.13.0`
+  ([#171](https://github.com/darkokoa/compose-datetime-wheel-picker/pull/171)). Android consumers
+  building against Compose 1.13.0 require `compileSdk` 37.1 or later; `minSdk` remains 21.
+- Updated **kotlinx-datetime** from `0.8.0` to `0.9.1`
+  ([#173](https://github.com/darkokoa/compose-datetime-wheel-picker/pull/173)). Internal default
+  time zone helpers still call `TimeZone.currentSystemDefault()`, preserving runtime compatibility
+  with applications that force `kotlinx-datetime 0.8.0` on the JVM. Public picker APIs are
+  unchanged.
+
 ## 1.5.0 - 2026-10-03
 
 ### Breaking changes

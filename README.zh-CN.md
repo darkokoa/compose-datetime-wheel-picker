@@ -49,8 +49,8 @@
 
 ```toml
 [versions]
-datetime-wheel-picker = "1.5.0"
-kotlinx-datetime = "0.8.0"
+datetime-wheel-picker = "1.5.1"
+kotlinx-datetime = "0.9.1"
 
 [libraries]
 datetime-wheel-picker = { module = "io.github.darkokoa:datetime-wheel-picker", version.ref = "datetime-wheel-picker" }
@@ -86,7 +86,7 @@ dependencies {
 
 ```kotlin
 implementation("io.github.darkokoa:datetime-wheel-picker:<version>")
-implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.8.0")
+implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.9.1")
 ```
 
 </details>
@@ -114,6 +114,7 @@ dependencies {
 
 | 库版本 | Kotlin | Compose Multiplatform | kotlinx-datetime | Android minSdk |
 |--------|--------|-----------------------|------------------|----------------|
+| 1.5.1 | 2.5.0 | 1.13.0 | 0.9.1 | 21 |
 | 1.5.0 | 2.4.20 | 1.12.1 | 0.8.0 | 21 |
 | 1.4.0 | 2.4.0 | 1.11.1 | 0.8.0 | 21 |
 
