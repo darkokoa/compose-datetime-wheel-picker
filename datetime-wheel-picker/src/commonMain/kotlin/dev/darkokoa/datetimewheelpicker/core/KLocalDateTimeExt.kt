@@ -4,11 +4,12 @@ import kotlinx.datetime.LocalDate
 import kotlinx.datetime.LocalDateTime
 import kotlinx.datetime.LocalTime
 import kotlinx.datetime.TimeZone
+import kotlinx.datetime.TimeZoneContext
 import kotlinx.datetime.toLocalDateTime
 import kotlin.time.Clock
 import kotlin.time.DurationUnit.*
 
-internal fun LocalDateTime.Companion.now(timeZone: TimeZone = TimeZone.currentSystemDefault()): LocalDateTime {
+internal fun LocalDateTime.Companion.now(timeZone: TimeZone = TimeZoneContext.System.currentTimeZone()): LocalDateTime {
   return Clock.System.now().toLocalDateTime(timeZone)
 }
 

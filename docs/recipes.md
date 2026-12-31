@@ -37,7 +37,7 @@ WheelDatePicker(
 ## Limited year range
 
 ```kotlin
-val today = Clock.System.now().toLocalDateTime(TimeZone.currentSystemDefault()).date
+val today = Clock.System.now().toLocalDateTime(TimeZoneContext.System.currentTimeZone()).date
 
 // The next 10 years
 WheelDatePicker(
